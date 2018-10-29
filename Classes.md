@@ -2,9 +2,12 @@ Classe Player
 - Posição inicial
 - Posição de saida
 - Posição final
-- Movimentação
 - Numero de peças
 - Turno
+
+Classe Peao
+- Posição
+- Movimentação
 
 Classe Menu -> Singleton
 - Botão de 'Novo Jogo'
