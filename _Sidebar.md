@@ -1,2 +1,3 @@
 - [Classes](https://github.com/ViniciusCortat/POO2018.2/wiki/Classes)
   - [Player](https://github.com/ViniciusCortat/POO2018.2/wiki/Classe-Player)
+  - [Peao](https://github.com/ViniciusCortat/POO2018.2/wiki/Classe-Peao)
