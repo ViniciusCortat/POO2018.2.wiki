@@ -10,4 +10,5 @@
 - SetColor
   - Recebe como parâmetro a cor do player(verde,vermelho,azul,amarelo), deve ser usado na criação do player.
   - Seta a variável 'Cor' com uma cor.
-- 
+- RetIni
+  - Recebe um Peao e o faz retornar a PosIni mais próxima
