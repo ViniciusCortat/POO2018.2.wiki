@@ -11,4 +11,4 @@
   - Recebe como parâmetro a cor do player(verde,vermelho,azul,amarelo), deve ser usado na criação do player.
   - Seta a variável 'Cor' com uma cor.
 - RetIni
-  - Recebe um Peao e o remove do tabuleiro e faz a imagem de uma peça voltar aa posição inicial mais próxima
+  - Recebe um Peao e o remove do tabuleiro e faz a imagem de uma peça voltar a posição inicial mais próxima
