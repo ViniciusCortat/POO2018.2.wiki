@@ -1,0 +1,13 @@
+-> Variáveis
+- String Cor -> cor do player.
+- Boolean Vector PosIni -> Vetor das 4 posições iniciais das peças, TRUE se estiver sendo ocupada FALSE caso contrario.
+- Boolean PosSaida -> posição de saida do player, TRUE se estiver sendo ocupada FALSE caso contrario.
+- Boolean Turn -> Turno do jogador, TRUE se estiver na vez dele FALSE caso contrario.
+- Peao Vector Peca -> Vetor de peças do jogador.
+- int numPecas -> Variável que guarda a quantidade de pecas restantes do jogador começando com 4.
+
+-> Métodos
+- SetColor
+  - Recebe como parâmetro a cor do player(verde,vermelho,azul,amarelo), deve ser usado na criação do player.
+  - Seta a variável 'Cor' com uma cor.
+- 
